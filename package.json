@@ -1,0 +1,26 @@
+{
+  "name": "nasnas",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @nasnas/client",
+    "dev:server": "npm run dev -w @nasnas/server",
+    "build": "npm run build -w @nasnas/client",
+    "typecheck": "tsc -p packages/shared && tsc -p packages/client && tsc -p packages/server && tsc -p scripts",
+    "test": "vitest run",
+    "qa": "tsx scripts/qa.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "playwright": "1.65",
+    "tsx": "^4.23.15",
+    "typescript": "5.9",
+    "vitest": "^5.1.2"
+  }
+}
