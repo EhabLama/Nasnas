@@ -1,0 +1,1 @@
+{"name":"@nasnas/client","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"devDependencies":{"vite":"^8.4.2"},"dependencies":{"@colyseus/sdk":"^0.18.10","@nasnas/shared":"*","pixi.js":"^8.23.0"}}
